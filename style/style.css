@@ -1,0 +1,212 @@
+:root {
+  --primary-color: #007bff;
+  --secondary-color: #6c757d;
+  --success-color: #28a745;
+  --info-color: #17a2b8;
+  --warning-color: #ffc107;
+  --danger-color: #dc3545;
+  --light-color: #f8f9fa;
+  --dark-color: #343a40;
+  --body-bg: #f8f9fa;
+  --body-color: #212529;
+  --border-color: #dee2e6;
+  --border-radius: 0.25rem;
+  --transition: all 0.5s ease-in-out;
+}
+
+*,
+html {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: poppins, sans-serif;
+  background: var(--body-bg);
+  height: 100vh;
+}
+
+.main-container {
+  margin: 0 auto;
+}
+
+/* navigation bar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.4rem;
+  background: var(--body-bg);
+  box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  padding-left: 1rem;
+}
+
+.logo h1 {
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+nav {
+  display: flex;
+  padding-right: 1rem;
+}
+
+nav ul {
+  display: flex;
+  gap: 1rem;
+  text-align: center;
+}
+
+nav ul li {
+  list-style: none;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: black;
+  font-size: 1.2rem;
+  font-weight: 600;
+  padding: 0.6rem;
+  /* background-color: rebeccapurple; */
+  border-radius: 8px;
+  transition: 0.2s ease;
+}
+
+nav ul li a:hover {
+  box-shadow: 0px 0px 20px rgb(255, 215, 0);
+  background: gold;
+}
+
+/*section*/
+#hero {
+  display: grid;
+  height: 630px;
+  grid-template-columns: 1fr 1fr;
+}
+
+.hero-left {
+  padding: 2rem;
+}
+
+.hero-left p {
+  text-align: justify;
+}
+
+.hero-left .pre-title {
+  font-size: 1.6rem;
+}
+
+.hero-left .hero-name {
+  font-size: 3rem;
+  margin-bottom: 0.4rem;
+}
+
+span {
+  color: rgb(255, 217, 0);
+}
+
+.hero-left h2 {
+  font-size: 1.5rem;
+  font-weight: 100;
+}
+
+.skills-container {
+  display: flex;
+  gap: 1rem;
+}
+
+.skill-h2 {
+  margin-top: 0.4rem;
+}
+
+.skills-container p {
+  font-weight: 600;
+}
+
+.skill {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--body-bg);
+  border: none;
+  border-radius: 8px;
+  padding: 2rem 0;
+  margin: 1.4rem 0;
+  width: 100%;
+  max-width: 110px;
+  box-shadow: 3px 3px 20px rgba(0, 0, 0, 0.1);
+  transition: 0.3s ease;
+}
+
+.skill:hover {
+  box-shadow: 0px 0px 20px rgb(255, 215, 0);
+  background: gold;
+}
+
+.resume {
+  display: inline-block;
+  /* padding: 1rem; */
+}
+
+.resume button {
+  padding: 0.8rem;
+  /* margin: 0 1rem; */
+  width: 362px;
+  border: none;
+  border-radius: 6px;
+  background: rgb(255, 215, 0);
+  box-shadow: 3px 3px 20px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.resume button:hover {
+  box-shadow: 0px 0px 20px rgb(255, 215, 0);
+  background: gold;
+}
+
+.h1-contact {
+  text-align: left;
+  margin: 1rem 0;
+}
+
+.container-contact {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+  padding: 1rem 1rem;
+  margin: 1.5rem 0;
+  width: 362px;
+  gap: 1rem;
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.1);
+  transition: 0.3s ease;
+}
+
+.contact {
+  gap: 1rem;
+}
+
+.p-contact {
+  font-weight: 600;
+}
+
+.p2-contact {
+  font-size: 0.9rem;
+}
+
+.container-contact:hover {
+  box-shadow: 0px 0px 20px rgb(255, 215, 0);
+  background: gold;
+}
+
+.footer {
+  text-align: center;
+  /* padding: 1rem; */
+}
